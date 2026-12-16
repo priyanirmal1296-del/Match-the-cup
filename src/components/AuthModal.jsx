@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Mail, Lock, User, Sparkles, Zap } from 'lucide-react';
+import { X, Mail, Lock, User, Zap } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { AVATARS } from '../data/previewData';
 
@@ -66,8 +66,8 @@ export default function AuthModal({ isOpen, onClose, onSuccess }) {
             <X className="h-4 w-4" />
           </button>
 
-          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-cyan-300">
-            <Sparkles className="h-4 w-4" /> Player Account
+          <div className="text-xs font-bold uppercase tracking-widest text-amber-300">
+            Player Account
           </div>
           <h2 className="font-display mt-1 text-2xl font-bold text-white">
             {mode === 'signin' ? 'Sign In to Race' : 'Create Racer Profile'}

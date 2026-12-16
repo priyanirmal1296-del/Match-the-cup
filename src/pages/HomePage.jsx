@@ -157,20 +157,16 @@ export default function HomePage({
           transition={{ duration: 0.5 }}
           className="lg:col-span-7"
         >
-          <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/35 bg-cyan-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-cyan-300">
-            <Zap className="h-3.5 w-3.5" /> 4-Player Real-Time Speed Cup Race
-          </div>
-
-          <h1 className="font-display mt-5 text-4xl font-bold leading-tight tracking-tight text-white sm:text-6xl">
+          <h1 className="font-display text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-6xl">
             MATCH THE CUP
-            <span className="block bg-gradient-to-r from-cyan-300 via-fuchsia-400 to-amber-300 bg-clip-text text-transparent neon-text-cyan">
+            <span className="block text-amber-300">
               RACE ARENA
             </span>
           </h1>
 
           <p className="mt-4 max-w-xl text-base text-slate-300 sm:text-lg">
-            Track the golden ball through blazing shuffles, outsmart three rivals across 10 intense rounds, and lock in the fastest pick for the{' '}
-            <span className="font-bold text-amber-300">+5 speed bonus</span>!
+            Follow the golden ball through 10 fast rounds. Lock in the right cup first to grab the{' '}
+            <span className="font-bold text-amber-300">+5 speed bonus</span>.
           </p>
 
           {/* Player Name & Avatar Quick Setup */}
@@ -300,10 +296,10 @@ export default function HomePage({
           transition={{ duration: 0.55, delay: 0.1 }}
           className="lg:col-span-5"
         >
-          <div className="relative rounded-3xl glass-panel-bright p-6 sm:p-8 text-center">
-            <div className="mb-3 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-purple-200">
-              <span>Interactive Preview</span>
-              <span className="text-cyan-300">Tap a Cup!</span>
+          <div className="relative rounded-3xl border border-white/12 bg-[#161238]/95 p-6 sm:p-8 text-center shadow-2xl">
+            <div className="mb-2 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-slate-400">
+              <span>Stage Demo</span>
+              <span className="text-amber-300">Click a cup to peek</span>
             </div>
 
             <div className="my-6 flex items-end justify-center gap-4 sm:gap-6">
@@ -321,23 +317,23 @@ export default function HomePage({
               ))}
             </div>
 
-            <div className="mx-auto h-3 w-11/12 rounded-full bg-gradient-to-r from-cyan-500/40 via-purple-500/60 to-pink-500/40 blur-[1px]" />
+            <div className="mx-auto h-4 w-11/12 rounded-full border border-white/10 bg-gradient-to-b from-indigo-950 to-slate-950 shadow-inner" />
 
             <div className="mt-6 grid grid-cols-3 gap-2.5 text-left">
-              <div className="rounded-xl bg-white/5 p-3 border border-white/10">
+              <div className="rounded-xl bg-white/[0.04] p-3 border border-white/10">
                 <Users className="h-4 w-4 text-cyan-300" />
                 <div className="mt-1 text-sm font-bold text-white">4 Players</div>
-                <div className="text-[11px] text-slate-400">Live synchronized</div>
+                <div className="text-[11px] text-slate-400">Same shuffle</div>
               </div>
-              <div className="rounded-xl bg-white/5 p-3 border border-white/10">
+              <div className="rounded-xl bg-white/[0.04] p-3 border border-white/10">
                 <Zap className="h-4 w-4 text-amber-300" />
                 <div className="mt-1 text-sm font-bold text-white">10 Rounds</div>
-                <div className="text-[11px] text-slate-400">3 → 5 cups</div>
+                <div className="text-[11px] text-slate-400">3 to 5 cups</div>
               </div>
-              <div className="rounded-xl bg-white/5 p-3 border border-white/10">
+              <div className="rounded-xl bg-white/[0.04] p-3 border border-white/10">
                 <ShieldCheck className="h-4 w-4 text-emerald-300" />
-                <div className="mt-1 text-sm font-bold text-white">Fair Play</div>
-                <div className="text-[11px] text-slate-400">Server-verified</div>
+                <div className="mt-1 text-sm font-bold text-white">+15 Max</div>
+                <div className="text-[11px] text-slate-400">Per round</div>
               </div>
             </div>
           </div>

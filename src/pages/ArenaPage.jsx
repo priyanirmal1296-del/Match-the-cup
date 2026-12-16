@@ -3,7 +3,7 @@ import { useNavigate, useParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   Timer,
-  Sparkles,
+  Target,
   CheckCircle2,
   Zap,
   Swords,
@@ -489,23 +489,23 @@ export default function ArenaPage({ playerName, selectedAvatar }) {
   const phaseBadge = () => {
     switch (phase) {
       case 'show_ball':
-        return { icon: Eye, text: 'Watch the Golden Ball!', color: 'text-amber-300 bg-amber-400/15 border-amber-400/35' };
+        return { icon: Eye, text: 'Watch the Ball!', color: 'text-amber-300 bg-amber-400/15 border-amber-400/35' };
       case 'cover':
-        return { icon: Sparkles, text: 'Get Ready...', color: 'text-purple-200 bg-purple-500/20 border-purple-400/35' };
+        return { icon: Target, text: 'Ready...', color: 'text-purple-200 bg-purple-500/20 border-purple-400/35' };
       case 'shuffling':
-        return { icon: Shuffle, text: 'Shuffling Cups — Keep Your Eyes Peeled!', color: 'text-pink-300 bg-pink-500/20 border-pink-400/35' };
+        return { icon: Shuffle, text: 'Shuffling Cups...', color: 'text-pink-300 bg-pink-500/20 border-pink-400/35' };
       case 'guessing':
         return {
           icon: Zap,
           text: myGuess
-            ? `Locked In Cup #${mySlotIndex + 1} — Waiting for others...`
-            : 'Pick the Cup Hiding the Ball!',
+            ? `Locked Cup #${mySlotIndex + 1} — Waiting for others`
+            : 'Pick a Cup!',
           color: 'text-cyan-300 bg-cyan-500/20 border-cyan-400/35',
         };
       case 'reveal':
-        return { icon: Sparkles, text: 'Ball Revealed!', color: 'text-emerald-300 bg-emerald-500/20 border-emerald-400/35' };
+        return { icon: Target, text: 'Round Reveal', color: 'text-emerald-300 bg-emerald-500/20 border-emerald-400/35' };
       default:
-        return { icon: Sparkles, text: '', color: '' };
+        return { icon: Target, text: '', color: '' };
     }
   };
 
@@ -527,7 +527,7 @@ export default function ArenaPage({ playerName, selectedAvatar }) {
             </div>
           ) : (
             <div className="flex items-center gap-2">
-              <Sparkles className="h-4 w-4 text-cyan-300" />
+              <Target className="h-4 w-4 text-amber-300" />
               <span className="font-display text-lg font-bold text-white">
                 Round {activeRoundNumber} <span className="text-slate-400">/ {TOTAL_ROUNDS}</span>
               </span>
