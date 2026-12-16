@@ -141,9 +141,7 @@ export default function ArenaPage({ playerName, selectedAvatar }) {
   localSubmissionsRef.current = localSubmissions;
   const advancedRoundIdRef = useRef(null);
 
-  // =========================================================
-  // ONLINE SERVER-AUTHORITATIVE ROUND ANIMATION & TIMER
-  // =========================================================
+  // Online round animation & server timer sync
   useEffect(() => {
     if (!isOnline || !currentRound) return undefined;
 
@@ -245,9 +243,7 @@ export default function ArenaPage({ playerName, selectedAvatar }) {
     }
   }, [isOnline, match?.status, match?.id, navigate, roomCode]);
 
-  // =========================================================
-  // LOCAL PRACTICE MODE LOOP (when !isOnline)
-  // =========================================================
+  // Offline practice mode loop
   useEffect(() => {
     if (isOnline) return undefined;
 
@@ -382,9 +378,7 @@ export default function ArenaPage({ playerName, selectedAvatar }) {
     return () => clearTimeout(nextTimer);
   }, [isOnline, phase, localRound, localTiebreaker, navigate, roomCode]);
 
-  // =========================================================
-  // HANDLERS & DERIVED VIEW DATA
-  // =========================================================
+  // Cup selection & derived display state
   const handleCupSelect = async (cupId) => {
     if (phase !== 'guessing' || submitting) return;
 

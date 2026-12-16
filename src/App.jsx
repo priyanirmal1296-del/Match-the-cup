@@ -75,6 +75,10 @@ export default function App() {
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </main>
+
+          <footer className="mx-auto max-w-6xl px-4 pb-8 pt-4 text-center text-xs text-slate-500 sm:px-6">
+            Match the Cup – Race Arena • 4-Player Real-Time Cup Shuffle
+          </footer>
         </div>
       </BrowserRouter>
     </AuthProvider>
