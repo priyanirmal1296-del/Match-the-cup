@@ -11,6 +11,7 @@ import {
   Zap,
   ShieldCheck,
   AlertTriangle,
+  Gamepad2,
 } from 'lucide-react';
 import Cup3D from '../components/Cup3D';
 import { AVATARS } from '../data/previewData';
@@ -225,7 +226,16 @@ export default function HomePage({
               className="arcade-btn-primary flex items-center gap-2.5 rounded-2xl px-6 py-3.5 font-display text-lg font-bold text-white cursor-pointer disabled:opacity-60"
             >
               <Play className="h-5 w-5 fill-current" />
-              {isConfigured ? 'Play Online' : 'Play Practice'}
+              Play Online
+            </button>
+
+            <button
+              type="button"
+              onClick={() => navigate('/arena/LOCAL1')}
+              className="arcade-btn-gold flex items-center gap-2.5 rounded-2xl px-6 py-3.5 font-display text-lg font-bold cursor-pointer"
+            >
+              <Gamepad2 className="h-5 w-5" />
+              Play Offline
             </button>
 
             <button
