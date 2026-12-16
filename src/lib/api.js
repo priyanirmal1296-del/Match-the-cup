@@ -27,10 +27,17 @@ export async function apiFetch(path, options = {}) {
     ...(options.headers || {}),
   };
 
-  const res = await fetch(`${API_URL}${path}`, {
-    ...options,
-    headers,
-  });
+  let res;
+  try {
+    res = await fetch(`${API_URL}${path}`, {
+      ...options,
+      headers,
+    });
+  } catch {
+    throw new Error(
+      `Cannot reach the game server (${API_URL}). Make sure the backend is running (cd server; npm run dev).`
+    );
+  }
 
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
