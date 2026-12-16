@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Fredoka", "Outfit", system-ui, sans-serif;
+    --font-sans: "Outfit", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    font-family: var(--font-sans);
+    background-color: #0b0720;
+    color: #f8fafc;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Glassmorphism Arcade Panels */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(30, 27, 75, 0.72) 0%,
+    rgba(17, 14, 48, 0.85) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  box-shadow:
+    0 18px 45px rgba(5, 3, 20, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.glass-panel-bright {
+  background: linear-gradient(
+    145deg,
+    rgba(55, 48, 128, 0.68) 0%,
+    rgba(28, 22, 82, 0.85) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(196, 181, 253, 0.35);
+  box-shadow:
+    0 20px 50px rgba(7, 4, 28, 0.7),
+    0 0 28px rgba(139, 92, 246, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* Neon & Arcade Button Effects */
+.neon-text-cyan {
+  text-shadow:
+    0 0 12px rgba(34, 211, 238, 0.75),
+    0 0 28px rgba(59, 130, 246, 0.45);
+}
+
+.neon-text-pink {
+  text-shadow:
+    0 0 12px rgba(244, 114, 182, 0.8),
+    0 0 28px rgba(168, 85, 247, 0.5);
+}
+
+.neon-text-gold {
+  text-shadow:
+    0 0 14px rgba(250, 204, 21, 0.75),
+    0 0 32px rgba(245, 158, 11, 0.45);
+}
+
+.arcade-btn-primary {
+  background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 50%, #8b5cf6 100%);
+  box-shadow:
+    0 6px 0 #1e3a8a,
+    0 12px 28px rgba(59, 130, 246, 0.45),
+    inset 0 2px 1px rgba(255, 255, 255, 0.35);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease;
+}
+
+.arcade-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+  box-shadow:
+    0 8px 0 #1e3a8a,
+    0 16px 34px rgba(34, 211, 238, 0.55),
+    inset 0 2px 1px rgba(255, 255, 255, 0.45);
+}
+
+.arcade-btn-primary:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    0 3px 0 #1e3a8a,
+    0 6px 16px rgba(59, 130, 246, 0.4),
+    inset 0 2px 1px rgba(255, 255, 255, 0.3);
+}
+
+.arcade-btn-pink {
+  background: linear-gradient(135deg, #ec4899 0%, #a855f7 55%, #6366f1 100%);
+  box-shadow:
+    0 6px 0 #581c87,
+    0 12px 28px rgba(236, 72, 153, 0.42),
+    inset 0 2px 1px rgba(255, 255, 255, 0.35);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease;
+}
+
+.arcade-btn-pink:hover:not(:disabled) {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+  box-shadow:
+    0 8px 0 #581c87,
+    0 16px 34px rgba(236, 72, 153, 0.55),
+    inset 0 2px 1px rgba(255, 255, 255, 0.45);
+}
+
+.arcade-btn-pink:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    0 3px 0 #581c87,
+    0 6px 16px rgba(168, 85, 247, 0.4);
+}
+
+.arcade-btn-gold {
+  background: linear-gradient(135deg, #facc15 0%, #f59e0b 60%, #ea580c 100%);
+  color: #1e1b4b;
+  box-shadow:
+    0 6px 0 #9a3412,
+    0 12px 28px rgba(245, 158, 11, 0.4),
+    inset 0 2px 1px rgba(255, 255, 255, 0.55);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease;
+}
+
+.arcade-btn-gold:hover:not(:disabled) {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+
+.arcade-btn-gold:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    0 3px 0 #9a3412,
+    0 6px 16px rgba(245, 158, 11, 0.35);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 12, 41, 0.6);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.5);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.7);
+}
